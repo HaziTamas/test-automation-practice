@@ -29,7 +29,7 @@ def test_check_voltage_negative_raises():
         check_voltage(-1)
 
 @pytest.mark.parametrize("v, expected", [
-    pytest.param(0, "LOW", id="0 boundary"),
+    pytest.param(0, "LOW", id="zero_boundary"),
     pytest.param(11.4, "LOW", id="low"),
     pytest.param(11.5, "OK", id="low_limit"),
     pytest.param(13, "OK", id="normal"),
