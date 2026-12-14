@@ -1,0 +1,3 @@
+Bench report
+Total Lines: 8
+Errors: 3
