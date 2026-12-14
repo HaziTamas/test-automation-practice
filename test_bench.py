@@ -6,15 +6,15 @@ from bench import PowerSupply
 def psu():
     return PowerSupply("PSU_1", 15.0)
 
-def test_new_psu(psu):
+def test_new_psu_is_off_with_zero_voltage(psu):
     assert not psu.on
     assert psu.voltage == 0.0
 
-def test_turn_on(psu):
+def test_power_on_sets_on_true(psu):
     psu.power_on()
     assert psu.on
 
-def test_voltage_off(psu):
+def test_set_voltage_while_off_raises(psu):
     assert not psu.on
     with pytest.raises(ValueError):
         psu.set_voltage(10)
