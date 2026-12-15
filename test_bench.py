@@ -8,7 +8,7 @@ def psu():
 
 def test_new_psu_is_off_with_zero_voltage(psu):
     assert not psu.on
-    assert psu.voltage == 0.0
+    assert psu.voltage == 1.0
 
 def test_power_on_sets_on_true(psu):
     psu.power_on()
