@@ -20,7 +20,7 @@ print(f"| {tests} | {passed} | {failures} | {errors} | {skipped} |")
 
 # 4. list the failed tests, only if there are any
 if failures > 0 or errors > 0:
-    print()                       # an empty line, so Markdown starts a new block
+    print()  # an empty line, so Markdown starts a new block
     print("**Failed tests:**")
     for case in suite.iter("testcase"):
         if case.find("failure") is not None or case.find("error") is not None:

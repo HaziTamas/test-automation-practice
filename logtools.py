@@ -8,12 +8,14 @@ def parse_voltage(text):
     else:
         return v
 
+
 def count_levels(lines):
     counts = {}
     for line in lines:
-        level = line.split()[2]                    
-        counts[level] = counts.get(level, 0) + 1   
+        level = line.split()[2]
+        counts[level] = counts.get(level, 0) + 1
     return counts
+
 
 def count_errors(path):
     count = 0
@@ -31,12 +33,13 @@ def write_report(path, report_path):
     total = 0
     with open(path) as f:
         for line in f:
-            total += 1                     # count every line
+            total += 1  # count every line
 
     with open(report_path, "w") as f:
         f.write("Bench report\n")
         f.write(f"Total Lines: {total}\n")
         f.write(f"Errors: {count_errors(path)}\n")
+
 
 def check_voltage(v, low=11.5, high=14.5):
     if v < 0:

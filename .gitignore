@@ -4,3 +4,5 @@ __pycache__/
 report.txt
 errors.txt
 report.xml
+.coverage
+htmlcov/
