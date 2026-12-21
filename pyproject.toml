@@ -1,0 +1,7 @@
+[tool.ruff]
+extend-exclude = ["lesson*.py"]
+
+[tool.coverage.report]
+exclude_also = [
+    'if __name__ == .__main__.:',
+]
